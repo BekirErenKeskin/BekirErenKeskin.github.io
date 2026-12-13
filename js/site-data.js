@@ -21,9 +21,9 @@ window.SITE_DATA = {
   vitrinGoster: true,
 
   suSiralar: [
-    "staja gidiyorum, calisiyorum.",
-    "uygulama gelistirmeye calisiyorum",
-    "i need to touch the sea ",
+    "okula gidiorum, ders calisiom, calisiyorum.",
+    "ika yapiyoruz onun üstünde calisiyorum",
+    "havalar cok soguk üsüdüm.",
   ],
 
   notlar: [
@@ -46,6 +46,12 @@ window.SITE_DATA = {
       tag: "devil",
       excerpt: "Şeytan gerçekten var mı? Yoksa insanlar suçlarının sorumluluğunu taşımamak için mi onu yarattı.",
     },
+    {
+      title: "Bitti",
+      date: "13 Ara 2026",
+      tag: "itsover",
+      excerpt: "Bir senemiz daha bitti ömrümüzde, bakalım 27'de ne göreceğiz, umarım güzel geçer.",
+    },
     
   ],
 
@@ -62,5 +68,6 @@ window.SITE_DATA = {
     { date: "Tem 2026", text: "Projeler bölümü artık GitHub'a değil kendi önbellekli sunucusuna bağlanıyor, sık gelen ziyaretçilerde daha hızlı." },
     { date: "Tem 2026", text: "Gerçek bir performans/erişilebilirlik taraması yapıldı ve bulunanlar düzeltildi: kontrast, sayfa yükleme hızı, görsel boyutları." },
     { date: "Tem 2026", text: "Google arama sonuçlarında görünen açıklama metni güncellendi." },
+    { date: "Ara 2026", text: "Birkaç şey değiştirdim önemsizdi." },
   ],
 };
