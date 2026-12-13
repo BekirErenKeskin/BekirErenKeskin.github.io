@@ -35,7 +35,7 @@ window.SITE_DATA = {
       // url: "https://...",  ← istersen buraya link ekle
     },
     {
-      title: "AI ile barışmak",
+      title: "Claude ile barışmak",
       date: "28 Haz 2026",
       tag: "gelecek",
       excerpt: "Bu kadar zor olan işleri bile bu kadar kolay bir şekilde yapması insanı hayrete düşürüyor.",
